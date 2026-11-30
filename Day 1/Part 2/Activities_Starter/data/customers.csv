@@ -1,0 +1,8 @@
+id,name,email,phone,postcode,region,credit_limit
+C001,  acme   LTD ,ACCOUNTS@ACME.EXAMPLE,01632 960123,ab1 2cd,North,5000
+C002,Brightside Co,,(01632) 960 456,SW1A 1AA,,2500.00
+C003,corner   shop,info@cornershop.example,07700900789,m11ae,south,
+C004,DELTA FOODS,sales@delta.example, ,EH1 1YZ,east,0
+C005,Echo Traders,echo@traders,01632-960-999,,West,1200.5
+C006,,orders@nobody.example,01632960111,B1 1AA,North,750
+C007,Foxglove & Sons,hello@foxglove.example,0163296,LS1 4AP,NORTH,abc

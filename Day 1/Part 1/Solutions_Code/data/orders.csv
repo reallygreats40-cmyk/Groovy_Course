@@ -1,0 +1,11 @@
+order_id,order_date,dispatch_date,customer,quantity,unit_price
+A101,2026-11-02,2026-11-04,Acme Ltd,4,2.50
+A102,2026-11-02,2026-11-03, Brightside Co ,1,19.99
+A103,2026-11-03,,Acme Ltd,2,19.99
+A104,2026-11-03,2026-11-07,Corner Shop,ten,2.50
+A105,2026-11-04,2026-11-05,Delta Foods,3,7.25
+A106,2026-11-04,2026-11-06,Echo Traders,5,
+A107,2026-11-05,2026-11-06,Brightside Co,12,0.10
+A108,2026-13-05,2026-11-07,Corner Shop,2,7.25
+A109,2026-11-06,2026-11-09,Delta Foods,7,0.70
+A110,2026-11-06,2026-11-08,Echo Traders,1,0.20,EXTRA

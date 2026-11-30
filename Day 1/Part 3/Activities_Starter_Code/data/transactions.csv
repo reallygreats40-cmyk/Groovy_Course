@@ -1,0 +1,11 @@
+txn_id,date,customer_id,category,amount,refunded,channel
+T001,2026-11-02,C001,Hardware,GBP 1250.00,N,online
+T002,02/11/2026,C002,Software, 89.99 ,no,store
+T003,2026-11-03,C001,Hardware,15.5,Y,online
+T004,3 Nov 2026,C003,Services,GBP 300,false,phone
+T005,2026-11-04,C002,Software,89.99,0,online
+T006,2026-11-04,C004,Hardware,abc,N,store
+T007,05/11/2026,C001,Services,120.00,yes,online
+T008,2026-11-06,C003,Software,49.95,,online
+T009,2026-11-06,C002,Hardware,1250.00,1,store
+T010,2026-11-07,C005,Training,600.00,N,online
