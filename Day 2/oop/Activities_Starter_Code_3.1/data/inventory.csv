@@ -1,0 +1,11 @@
+sku,name,category,quantity,unit,unit_cost,supplier_id,expiry,hazard_class
+SKU-001,Olive Oil 1L,Food,120,EA,4.20,S01,2027-03-01,
+SKU-002,Basmati Rice,Food,18,KG,1.85,S02,2027-08-15,
+SKU-003,Bleach 5L,Cleaning,40,EA,3.10,S03,,8
+SKU-004,Paper Towels,Cleaning,0,PK,6.50,S03,,
+SKU-005,Fresh Milk 2L,Food,25,EA,1.45,S01,2026-11-12,
+SKU-006,Lamp Oil 1L,Hardware,12,EA,7.80,S04,,3
+SKU-007,Sugar,Food,350,KG,0.95,S02,2028-01-31,
+SKU-008,Gloves (box),Cleaning,6,PK,4.75,S05,,
+SKU-009,Yoghurt 500g,Food,40,EA,0.89,S01,2026-11-09,
+SKU-010,Batteries AA,Hardware,-4,PK,5.20,S04,,9

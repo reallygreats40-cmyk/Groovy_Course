@@ -1,0 +1,13 @@
+claim_id,employee,grade,department,category,amount,claim_date,receipt,description
+E001,Ada Brown,G3,Sales,Meals,42.50,2026-11-02,Y,Client lunch
+E002,Ben Carter,G5,IT,Travel,310.00,2026-11-03,Y,Train to Leeds
+E003,Chloe Davis,G2,Finance,Meals,68.00,2026-11-03,Y,Team dinner
+E004,Dan Evans,G3,Sales,Accommodation,145.00,2026-11-04,N,Hotel Manchester
+E005,Ada Brown,G3,Sales,Meals,42.50,2026-11-02,Y,Client lunch
+E006,Femi Green,G4,IT,Equipment,899.99,2026-11-07,Y,Laptop dock
+E007,Gita Hall,G1,HR,Travel,18.40,2026-11-05,N,Taxi
+E008,Hugo Ince,G5,Finance,Training,1200.00,2026-11-06,Y,Course fee
+E009,Isla Jones,G2,IT,Travel,,2026-11-06,Y,Parking
+E010,Jack King,G3,Sales,Gifts,75.00,2026-11-08,Y,Client gift
+E011,Kemi Lee,G4,HR,Meals,25.00,2026-11-04,Y,Working lunch
+E012,Liam Moss,G1,Finance,Accommodation,95.00,2026-11-05,Y,Hotel Bristol

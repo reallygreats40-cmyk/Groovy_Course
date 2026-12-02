@@ -1,0 +1,6 @@
+customer_type,min_amount,max_amount,rate
+trade,0,99.99,0.00
+trade,100,499.99,0.05
+trade,500,999999,0.10
+retail,0,999.99,0.00
+retail,1000,999999,0.05

@@ -1,0 +1,6 @@
+supplier_id,name,country,rating,lead_days
+S01,Fresh Farms Ltd,UK,4.6,2
+S02,Global Grains,India,4.1,21
+S03,CleanCo,UK,3.8,5
+S04,Brightway Supplies,Germany,4.4,10
+S05,SafeHands,Malaysia,,30

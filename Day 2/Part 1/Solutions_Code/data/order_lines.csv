@@ -1,0 +1,15 @@
+order_id,date,region,customer,product,category,quantity,unit_price,status
+O1001,2026-11-02,North,Acme Ltd,Widget,Hardware,4,2.50,shipped
+O1002,2026-11-02,South,Brightside Co,Gadget,Hardware,1,19.99,shipped
+O1003,2026-11-03,North,Acme Ltd,Licence,Software,2,49.00,shipped
+O1004,2026-11-03,East,Corner Shop,Widget,Hardware,10,2.50,cancelled
+O1005,2026-11-04,South,Delta Foods,Support,Services,3,75.00,shipped
+O1006,2026-11-04,West,Echo Traders,Widget,Hardware,,2.50,pending
+O1007,2026-11-05,East,Corner Shop,Licence,Software,5,49.00,shipped
+O1008,2026-11-05,North,Foxglove & Sons,Gadget,Hardware,3,19.99,returned
+O1009,2026-11-06,West,Echo Traders,Support,Services,1,75.00,shipped
+O1010,2026-11-06,South,Brightside Co,Licence,Software,4,49.00,pending
+O1011,2026-11-07,North,Acme Ltd,Support,Services,2,75.00,shipped
+O1012,2026-11-07,East,Delta Foods,Gadget,Hardware,6,19.99,shipped
+O1013,2026/11/08,West,Echo Traders,Gadget,Hardware,2,19.99,lost
+O1014,2026-11-08,South,Delta Foods,Licence,Software,1,abc,shipped
