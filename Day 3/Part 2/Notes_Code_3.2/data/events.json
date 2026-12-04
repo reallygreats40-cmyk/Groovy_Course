@@ -1,0 +1,13 @@
+{
+  "source": "web-analytics",
+  "exported": "2026-11-09T18:00:00Z",
+  "events": [
+    {"id": 1, "user": "u101", "type": "view",     "page": "/home",     "ms": 1200, "device": {"os": "Android", "mobile": true}},
+    {"id": 2, "user": "u101", "type": "purchase", "page": "/checkout", "ms": 5400, "value": 49.99, "device": {"os": "Android", "mobile": true}},
+    {"id": 3, "user": "u205", "type": "view",     "page": "/products", "ms": 800,  "device": {"os": "Windows", "mobile": false}},
+    {"id": 4, "user": "u205", "type": "view",     "page": "/home",     "ms": 650,  "device": {"os": "Windows", "mobile": false}},
+    {"id": 5, "user": "u310", "type": "purchase", "page": "/checkout", "ms": 7300, "value": 120.00, "device": {"os": "iOS", "mobile": true}},
+    {"id": 6, "user": null,   "type": "view",     "page": "/home",     "ms": 300,  "device": null},
+    {"id": 7, "user": "u310", "type": "signup",   "page": "/account",  "ms": 2100, "device": {"os": "iOS", "mobile": true}}
+  ]
+}

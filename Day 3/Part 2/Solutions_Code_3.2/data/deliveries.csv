@@ -1,0 +1,7 @@
+delivery_id,sku,supplier,received,quantity,notes
+D-01,P-101,S01,2026-11-03,24,"Boxed, sealed"
+D-02,P-102,S02,04/11/2026,12,
+D-03,P-105,S03,5 Nov 2026,30,"Short by 6, invoice says 36"
+D-04,P-103,S02,2026-11-07,6,"Supplier ""Bean Co"" substitute"
+D-05,P-107,S02,08/11/2026,10,"Rejected, product discontinued"
+D-06,P-106,S01,9 Nov 2026,20,

@@ -1,0 +1,15 @@
+id,date,account,type,amount,currency,category
+T001,2026-10-01,ACC-1,credit,2500.00,GBP,Income
+T002,2026-10-02,ACC-1,debit,45.20,GBP,Food
+T003,2026-10-03,ACC-1,Debit,12.99,GBP,Entertainment
+T004,2026-10-05,ACC-2,debit,£120.00,GBP,Travel
+T005,2026-10-07,ACC-2,debit,,GBP,Food
+T006,2026-10-08,ACC-1,debit,80.00,EUR,Travel
+T007,2026-10-31,ACC-1,transfer,200.00,GBP,Savings
+T008,2026-11-01,ACC-1,credit,2500.00,GBP,Income
+T009,2026-11-02,ACC-2,debit,n/a,GBP,Food
+T010,2026-11-31,ACC-1,debit,15.00,GBP,Travel
+T011,2026-11-04,ACC-1,debit,64.80,GBP,Food
+T002,2026-10-02,ACC-1,debit,45.20,GBP,Food
+T012,2026-11-06,ACC-2,debit,1000.00,gbp,Equipment
+T013,2026-11-07,ACC-1,debit,38.50,GBP,Entertainment

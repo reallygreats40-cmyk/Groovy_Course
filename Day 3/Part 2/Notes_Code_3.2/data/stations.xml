@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stations network="North Weather Group" units="metric">
+  <station id="ST01" name="Leeds" elevation="63">
+    <reading date="2026-11-01" temp="8.5" rain="2.4"/>
+    <reading date="2026-11-02" temp="7.1" rain="0.0"/>
+    <reading date="2026-11-03" temp="6.4" rain="5.8"/>
+  </station>
+  <station id="ST02" name="York" elevation="17">
+    <reading date="2026-11-01" temp="9.0" rain="1.2"/>
+    <reading date="2026-11-02" temp="7.8" rain=""/>
+    <reading date="2026-11-03" temp="6.9" rain="4.1"/>
+  </station>
+  <station id="ST03" name="Harrogate" elevation="140" status="offline">
+    <note>Sensor replaced on 2026-11-02</note>
+  </station>
+</stations>

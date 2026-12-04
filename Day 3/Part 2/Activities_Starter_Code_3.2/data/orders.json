@@ -1,0 +1,29 @@
+{
+  "exported": "2026-11-10T08:00:00",
+  "orders": [
+    {"id": "O-1001", "date": "2026-11-02", "status": "shipped",
+     "customer": {"id": "C01", "name": "Corner Cafe", "email": "orders@cornercafe.example"},
+     "lines": [{"sku": "P-100", "qty": 10, "price": 4.20}, {"sku": "P-102", "qty": 4, "price": 5.60}]},
+    {"id": "O-1002", "date": "03/11/2026", "status": "shipped",
+     "customer": {"id": "C02", "name": "Hill Street Deli", "email": "buy@hillstdeli.example"},
+     "lines": [{"sku": "P-105", "qty": 12, "price": 2.40}]},
+    {"id": "O-1003", "date": "4 Nov 2026", "status": "pending",
+     "customer": {"id": "C01", "name": "Corner Cafe", "email": "orders@cornercafe.example"},
+     "lines": [{"sku": "P-103", "qty": 2, "price": 18.90}, {"sku": "P-101", "qty": 6, "price": 3.85}]},
+    {"id": "O-1004", "date": "2026-11-05T14:30:00", "status": "pending",
+     "customer": {"id": "C03", "name": "Station Kiosk", "email": null},
+     "lines": [{"sku": "P-104", "qty": 30, "price": 1.95}]},
+    {"id": "O-1005", "date": "2026-11-06", "status": "pending",
+     "customer": {"id": "C04", "name": "Green Grocer", "email": "hello@greengrocer.example"},
+     "lines": []},
+    {"id": "O-1006", "date": "07/11/2026", "status": "shipped",
+     "customer": {"id": "C02", "name": "Hill Street Deli", "email": "buy@hillstdeli.example"},
+     "lines": [{"sku": "P-100", "qty": "2", "price": 4.20}, {"sku": "P-105", "qty": 5, "price": 2.40}]},
+    {"id": "O-1007", "date": "8 Nov 2026", "status": "cancelled",
+     "customer": {"id": "C03", "name": "Station Kiosk", "email": null},
+     "lines": [{"sku": "P-102", "qty": 3, "price": 5.60}]},
+    {"id": "O-1008", "date": "2026-11-09", "status": "pending",
+     "customer": {"id": "C05", "name": "Book Nook", "email": "cafe@booknook.example"},
+     "lines": [{"sku": "P-100", "qty": 8, "price": 4.20}, {"sku": "P-999", "qty": 1, "price": 9.99}]}
+  ]
+}

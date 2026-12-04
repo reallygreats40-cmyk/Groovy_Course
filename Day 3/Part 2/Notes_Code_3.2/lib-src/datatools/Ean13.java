@@ -1,0 +1,28 @@
+package datatools;
+
+/** Validates EAN-13 product barcodes using the standard check digit rule. */
+public final class Ean13 {
+
+    private Ean13() { }
+
+    /** Returns the check digit for the first 12 digits of a barcode. */
+    public static int checkDigit(String first12) {
+        if (first12 == null || !first12.matches("\\d{12}")) {
+            throw new IllegalArgumentException("Expected 12 digits but got: " + first12);
+        }
+        int sum = 0;
+        for (int i = 0; i < 12; i++) {
+            int digit = first12.charAt(i) - '0';
+            sum += (i % 2 == 0) ? digit : digit * 3;
+        }
+        return (10 - sum % 10) % 10;
+    }
+
+    /** Returns true when the code has 13 digits and a correct check digit. */
+    public static boolean isValid(String code) {
+        if (code == null || !code.matches("\\d{13}")) {
+            return false;
+        }
+        return checkDigit(code.substring(0, 12)) == code.charAt(12) - '0';
+    }
+}

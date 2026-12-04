@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue currency="GBP" updated="2026-11-01">
+  <product sku="P-100" category="Tea">
+    <name>Green Tea (50 bags)</name>
+    <barcode>5012345001005</barcode>
+    <price>4.20</price>
+    <stock>40</stock>
+    <supplier ref="S01"/>
+  </product>
+  <product sku="P-101" category="Tea">
+    <name>Earl Grey (80 bags)</name>
+    <barcode>5012345001012</barcode>
+    <price>3.85</price>
+    <stock>12</stock>
+    <supplier ref="S01"/>
+  </product>
+  <product sku="P-102" category="Coffee">
+    <name>Ground Coffee 227g</name>
+    <barcode>5012345001029</barcode>
+    <price>5.60</price>
+    <stock>8</stock>
+    <supplier ref="S02"/>
+  </product>
+  <product sku="P-103" category="Coffee">
+    <name>Coffee Beans 1kg</name>
+    <barcode>5012345001036</barcode>
+    <price>18.90</price>
+    <stock>5</stock>
+    <supplier ref="S02"/>
+  </product>
+  <product sku="P-104" category="Snacks">
+    <name>Oat Biscuits</name>
+    <barcode>5012345001046</barcode>
+    <price>1.95</price>
+    <stock>60</stock>
+    <supplier ref="S03"/>
+  </product>
+  <product sku="P-105" category="Snacks">
+    <name>Dark Chocolate 100g</name>
+    <barcode>5012345001050</barcode>
+    <price>2.40</price>
+    <stock>25</stock>
+    <supplier ref="S03"/>
+  </product>
+  <product sku="P-106" category="Tea">
+    <name>Chamomile (20 bags)</name>
+    <barcode>5012345001067</barcode>
+    <stock>18</stock>
+    <supplier ref="S01"/>
+  </product>
+  <product sku="P-107" category="Coffee" discontinued="true">
+    <name>Instant Coffee 200g</name>
+    <barcode>5012345001074</barcode>
+    <price>6.75</price>
+    <stock>0</stock>
+    <supplier ref="S02"/>
+  </product>
+</catalogue>
